@@ -5,7 +5,7 @@ update 2026 of march - may as of current
 shi is forgotten whahaha
 
 
->https://mitodocode.github.io/MitoWebsiteOfficial/
+>https://mitodocode.github.io/MitoPersonalWebsiteOfficial/<
 
 to do
 
